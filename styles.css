@@ -1,0 +1,255 @@
+/* ==============================
+   MODERN PORTFOLIO DESIGN
+   Author: Nitin Chudhari
+============================== */
+* {
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #1cc5df;
+  color: #ccd6f6;
+  line-height: 1.6;
+}
+
+/* HEADER NAVBAR */
+.nav {
+  background-color: rgba(2, 14, 26, 0.95);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.brand {
+  font-size: 1.5rem;
+  color: #64fffc;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.nav-links a {
+  color: #ccced4;
+  margin: 0 1rem;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+.nav-links a:hover {
+  color: #49f7ce;
+}
+
+/* HERO SECTION */
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 4rem 2rem;
+  flex-wrap: wrap;
+}
+
+.hero-left {
+  
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start; /* or center */
+  gap: 1rem; /* adds equal space between all items */
+max-width: 600px;
+
+}
+
+.hero-left h1 {
+  font-size: 2.5rem;
+  color: #dbe4e2;
+}
+
+.hero-left p {
+  color: #01040f;
+  margin: 1rem 0;
+}
+
+.btn {
+  background: #cfe0ec;
+  color: #0a192f;
+  padding: 0.6rem 1.2rem;
+  margin-right: 10px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: all 0.3s;
+}
+
+btn:hover {
+  background: #0a192f;
+  color: #64ffda;
+  border: 1px solid #64ffda;
+}
+
+.hero-right img {
+  width: 250px;
+  border-radius: 50%;
+  border: 3px solid #64ffda;
+  margin-top: 2rem;
+}
+
+/* SKILLS */
+.skills {
+  background-color: #112240;
+  padding: 3rem 1rem;
+  text-align: center;
+}
+
+.skills h2 {
+  color: #64ffda;
+  margin-bottom: 1rem;
+}
+
+.skill {
+  background: #233554;
+  display: inline-block;
+  color: #64ffda;
+  padding: 0.6rem 1.2rem;
+  margin: 0.5rem;
+  border-radius: 20px;
+  transition: all 0.3s;
+}
+
+/*.skill:hover {
+  background: #64ffda;
+  color: #0a192f;
+}
+
+/* FOOTER */
+footer {
+  text-align: center;
+  padding: 1rem;
+  background-color: #112240;
+  color: #202022;
+  font-size: 0.9rem;
+}
+/* ===== PROJECTS PAGE ===== */
+.projects {
+  padding: 4rem 2rem;
+  text-align: center;
+  background-color: #0a192f;
+  color: #ccd6f6;
+}
+
+.projects h1 {
+  color: #64ffda;
+  font-size: 2.2rem;
+  margin-bottom: 1rem;
+}
+
+.intro {
+  color: #8892b0;
+  max-width: 700px;
+  margin: 0 auto 2rem auto;
+  line-height: 1.5;
+}
+
+.project-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 2rem;
+  margin-top: 2rem;
+}
+
+.project-card {
+  background: #112240;
+  border-radius: 16px;
+  padding: 2rem;
+  text-align: left;
+  box-shadow: 0 0 20px rgba(100, 255, 218, 0.05);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.project-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 0 25px rgba(100, 255, 218, 0.2);
+}
+
+.project-card h2 {
+  color: #64ffda;
+  margin-bottom: 0.5rem;
+}
+
+.project-card p {
+  color: #a8b2d1;
+  margin-bottom: 1.2rem;
+  font-size: 0.95rem;
+}
+
+.project-btn {
+  display: inline-block;
+  background-color: #64ffda;
+  color: #0a192f;
+  padding: 0.6rem 1.2rem;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: all 0.3s;
+}
+
+.project-btn:hover {
+  background: transparent;
+  border: 1px solid #64ffda;
+  color: #64ffda;
+}
+
+/* Responsive tweak */
+@media (max-width: 768px) {
+  .project-card {
+    text-align: center;
+  }
+}
+/* ===== CONTACT PAGE ===== */
+.contact {
+  padding: 4rem 2rem;
+  background-color: #0a192f;
+  color: #ccd6f6;
+  text-align: center;
+}
+
+.contact h1 {
+  color: #64ffda;
+  font-size: 2.2rem;
+  margin-bottom: 1rem;
+}
+
+.contact .intro {
+  color: #8892b0;
+  margin-bottom: 2rem;
+}
+
+.contact-box {
+  background: #112240;
+  display: inline-block;
+  padding: 2rem 3rem;
+  border-radius: 16px;
+  box-shadow: 0 0 20px rgba(100, 255, 218, 0.08);
+  text-align: left;
+}
+
+.contact-box p {
+  margin: 1rem 0;
+  font-size: 1rem;
+}
+
+.contact-box a {
+  color: #64ffda;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.contact-box a:hover {
+  text-decoration: underline;
+}
+
